@@ -68,7 +68,9 @@
           "options": {
             "hmr": false,
             "allowedHosts": [
-              "dxqufpipeqnacdvnoerp69i2.181.135.91.136.sslip.io"
+              "dxqufpipeqnacdvnoerp69i2.181.135.91.136.sslip.io",
+              "linea-de-tiempo-fp-production.127-0-0-1.sslip.io",
+              ".sslip.io"
             ]
           },
           "configurations": {
