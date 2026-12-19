@@ -65,3 +65,9 @@ El jefe del Ministerio del Trabajo, recuerden, es el presidente de la República
 Y lo tercero que pasó es que a la semana siguiente de esto, Duque entregó el poder y a los 15 días terminó con Gianni Infantino y ahora juega fútbol con las viejas glores del deporte y hace sus cabecitas.
 
 Saben que meterse con el fútbol puede dar votos y puede dar poder, pero extrañamente, extrañamente, todos siempre han terminado delineados del lado del fútbol.
+
+
+El 25 de junio de 2020, el Consejo de la FIFA eligió la candidatura conjunta de Australia y Nueva Zelanda para el Mundial femenino de 2023 por 22 votos frente a 13 de Colombia. [FIFA, votación y decisión](https://inside.fifa.com/tournaments/womens/womensworldcup/australia-new-zealand2023/media-releases/australia-and-new-zealand-selected-as-hosts-of-fifa-women-s-world-cup-2023tm).
+
+
+En octubre de 2020, la SIC resolvió los recursos de reposición sobre la sanción por la boletería de las eliminatorias a Rusia 2018. Se trataba de un expediente administrativo colombiano, no de una condena penal. [SIC, Resolución 61732 de 2020](https://sedeelectronica.sic.gov.co/sites/default/files/boletin-juridico/boletin/docs/RESOLUCI%C3%93N%2061732%20DEL%2001-10-20%20-%20RESUELVE%20UNOS%20RECURSO%20DE%20REPOSICI%C3%93N%20-%20CONFIRMA%20-%20BOLETER%C3%8DA%20DE%20F%C3%9ATBOL.pdf).

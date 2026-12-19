@@ -22,3 +22,6 @@ Fotos → 1971_Pan_American_Games_logo.svg
 → colombiazapote2.jpg
 
 → periodico1971.jpg
+
+
+La disputa por representar al fútbol colombiano precedió al gobierno de Lleras Restrepo. Según la FCF, la Dimayor y varias ligas crearon Fedebol en 1964; en 1966 obtuvo reconocimiento provisional de la FIFA. La reorganización culminó en una asamblea en junio de 1971, ya bajo Misael Pastrana. [FCF, historia institucional, párrafos sobre Adefútbol/Fedebol](https://fcf.com.co/2012/05/02/https-fcf-com-co-index-php-2012-05-02-la-historia-de-nuestro-futbol/).

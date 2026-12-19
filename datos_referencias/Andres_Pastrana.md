@@ -66,3 +66,5 @@ https://www.vavel.com/colombia/futbol-colombiano/2015/07/29/519048-colombia-logr
 https://www.infobae.com/america/colombia/2021/05/20/la-vez-que-la-conmebol-cancelo-la-copa-america-de-2001-en-colombia-organizada-por-andres-pastrana/
 
 https://www.eltiempo.com/archivo/documento/mam-434658
+
+El 8 de junio de 1999, la oficina de sanciones del Tesoro estadounidense (OFAC) incluyó al América de Cali en su lista por sus vínculos con el cartel de Cali. La decisión fue de la autoridad estadounidense, no del gobierno colombiano. [Departamento del Tesoro de Estados Unidos: América de Cali](https://home.treasury.gov/news/press-releases/jl1885).

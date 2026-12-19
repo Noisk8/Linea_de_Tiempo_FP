@@ -40,3 +40,12 @@ referencias
 
 https://www.las2orillas.co/los-millonarios-contratos-colombia-emperador-llamado-florentino-perez/
 
+
+
+El 3 de abril de 2013, el Tesoro estadounidense retiró al América de Cali de su lista de sanciones tras determinar que las personas designadas ya no eran propietarias del club ni lo controlaban. [Departamento del Tesoro de Estados Unidos: retiro de la sanción](https://home.treasury.gov/news/press-releases/jl1885).
+
+
+En 2012, el Estatuto del Aficionado reguló los derechos y deberes de los hinchas y la participación de las barras organizadas en las comisiones locales de convivencia. [Decreto 1007](https://jurinfo.jep.gov.co/Normograma/Compilacion/docs/decreto_1007_2012.htm).
+
+
+En octubre de 2016, la Dimayor presentó la primera edición de la liga profesional femenina para la temporada 2017. [Dimayor, lanzamiento de la liga](https://dimayor.com.co/2016/10/20/ahora-es-el-turno-de-ellas-se-lanzo-la-liga-femenina-aguila-2017/).

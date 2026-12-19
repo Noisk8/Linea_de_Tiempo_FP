@@ -39,6 +39,12 @@ export class DetailComponent implements OnDestroy {
     return this.allEntries.findIndex(e => e.id === this.entry?.id);
   }
 
+  get editorialImageAfterIndex(): number {
+    const lastIndex = (this.entry?.paragraphs.length ?? 0) - 1;
+    const configured = this.entry?.editorialImageAfterIndex ?? 0;
+    return Math.max(0, Math.min(configured, lastIndex));
+  }
+
   constructor(
     private route: ActivatedRoute,
     private title: Title,

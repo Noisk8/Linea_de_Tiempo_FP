@@ -13,3 +13,6 @@ Posteriormente, decisiones judiciales sustentaron las denuncias de Lara. **Hern�
 En **1985** una *comision de notables* impulsa el cambio de uniforme de la **Seleccion Colombia**. En esa comision se mencionan nombres como **Daniel Samper Pizano**, **Alberto Casas** y **Carlos Cure**, entre otros. El **tricolor amarillo, azul y rojo** se presenta oficialmente el **8 de febrero de 1985** con fotos publicas; el lanzamiento queda asociado a **Amparo Grisales**, recordada como la primera figura en posar con la nueva camiseta. el diseño del uniforme fue por la diseñadora María Elvira Pardo
 
 Lectura critica: el gobierno oscila entre **control moral** del futbol y **uso simbolico** del deporte para construir **identidad nacional**, mientras el narcotráfico comienza a permear las estructuras del futbol profesional.
+
+
+El 25 de octubre de 1982, Betancur anunció que Colombia no organizaría el Mundial de 1986. En su discurso cuestionó las exigencias de la FIFA frente a otras prioridades de gasto del país. [El País, crónica contemporánea del discurso, 27/10/1982](https://elpais.com/diario/1982/10/27/deportes/404521215_850215.html).

@@ -13,3 +13,6 @@ Referencias:
 - https://es.wikipedia.org/wiki/Jorge_Eli%C3%A9cer_Gait%C3%A1n
 - https://es.wikipedia.org/wiki/Bogotazo
 - https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948
+
+
+Mientras crecía la liga profesional masculina, las mujeres también jugaban al fútbol. Gabriela Ardila Biela reconstruye sus experiencias en Colombia desde 1949. [Editorial Javeriana: A las patadas](https://www.javeriana.edu.co/editorial/w/patadas).
