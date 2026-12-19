@@ -66,12 +66,7 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "options": {
-            "hmr": false,
-            "allowedHosts": [
-              "dxqufpipeqnacdvnoerp69i2.181.135.91.136.sslip.io",
-              "linea-de-tiempo-fp-production.127-0-0-1.sslip.io",
-              ".sslip.io"
-            ]
+            "hmr": false
           },
           "configurations": {
             "production": {
