@@ -42,7 +42,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "En la revolución de 1885 se le volteó a los liberales y terminó gobernando con el Partido Conservador; ese giro marca el arranque de la Regeneración y el impulso a la Constitución de 1886<sup>2,7</sup>.",
       "Durante la consolidación de su gobierno centralista, el país experimentó el desarrollo de importantes obras de infraestructura. A finales del siglo XIX y a principios del XX, ingenieros y marineros británicos encargados de construir redes ferroviarias (como el Ferrocarril de Bolívar y el muelle de Puerto Colombia) empezaron a practicar un deporte desconocido: el 'football'<sup>3,4</sup>.",
       "Los trabajadores locales y estibadores observaron estos partidos informales, adaptando el juego. Así, mientras Núñez moldeaba la nación desde la política, el fútbol entraba silenciosamente por los puertos del Caribe, echando raíces entre la clase obrera antes de saltar a las élites bogotanas<sup>3,4</sup>.",
-      "Tres años después de la muerte de Núñez (1897), el legado portuario que él impulsó durante su gobierno continuó manifestándose en nuevos deportes. El <strong>20 de julio de 1897</strong> se jugó por primera vez béisbol en Cartagena, en el sector de El Cabrero frente a su antigua casa, demostrando cómo los puertos seguían siendo, ya sin Núñez en el poder, la principal vía de entrada del deporte moderno al país<sup>5</sup>."
+      "Tres años después de la muerte de Núñez (1897), el legado portuario que él impulsó durante su gobierno continuó manifestándose en nuevos deportes. El <strong>20 de julio de 1897</strong> se jugó por primera vez béisbol en Cartagena, en el sector de El Cabrero frente a su antigua casa, según documentó el historiador y periodista <strong>Raúl Porto Cabrales</strong>, quien también recogió el antecedente oral de <strong>1874</strong> en Marialabaja (donde el cubano Francisco Balmaceda habría instalado un campo para trabajadores de su ingenio), demostrando cómo los puertos seguían siendo la principal vía de entrada del deporte moderno al país<sup>5,6,8</sup>."
     ],
     editorialImage: [{
       url: "https://primertiempo.co/wp-content/uploads/2021/07/Historia-del-beisbol.jpg",
@@ -87,16 +87,20 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "La Regeneracion (Banrepcultural)",
         url: "https://www.banrepcultural.org/biblioteca-virtual/credencial-historia/numero-100/la-regeneracion"
+      },
+      {
+        label: "124 años de béisbol en Cartagena (PrimerTiempo)",
+        url: "https://primertiempo.co/beisbol/124-anos-de-beisbol-en-cartagena/"
       }
     ],
     name_en: "Rafael Nuñez",
     shortDescription_en: "Regeneration, 1886 Constitution, and the arrival of football.",
     paragraphs_en: [
       "The profile presents him as a frustrated poet: Rafael Nuñez was the last president of the United States of Colombia and the first of the Republic of Colombia; he is attributed with the lyrics of the National Anthem.<sup>1</sup>",
-      "In the revolution of 1885 he turned to the liberals and ended up governing with the Conservative Party; that shift marks the beginning of the Regeneration and the drive for the 1886 Constitution.<sup>2</sup>",
+      "In the revolution of 1885 he turned to the liberals and ended up governing with the Conservative Party; that shift marks the beginning of the Regeneration and the drive for the 1886 Constitution.<sup>2,7</sup>",
       "During the consolidation of his centralist government, the country experienced the development of important infrastructure works. In the late 19th and early 20th centuries, British engineers and sailors in charge of building railway networks (such as the Bolívar Railway and the Puerto Colombia pier) began to practice an unknown sport: 'football'.<sup>3,4</sup>",
-      "Local workers and stevedores observed these informal matches, adapting the game. Thus, while Nuñez shaped the nation through politics, football silently entered through the Caribbean ports, taking root among the working class before jumping to the Bogota elites.",
-      "Three years after Nunez's death (1897), the port legacy he promoted during his government continued to foster new sports. On <strong>July 20, 1897</strong>, baseball was played for the first time in Cartagena, in the El Cabrero neighborhood in front of his former home, demonstrating how ports remained—already without Nunez in power—the main gateway for modern sports into the country.<sup>5</sup>"
+      "Local workers and stevedores observed these informal matches, adapting the game. Thus, while Nuñez shaped the nation through politics, football silently entered through the Caribbean ports, taking root among the working class before jumping to the Bogota elites.<sup>3,4</sup>",
+      "Three years after Nunez's death (1897), the port legacy he promoted during his government continued to foster new sports. On <strong>July 20, 1897</strong>, baseball was played for the first time in Cartagena, in the El Cabrero neighborhood in front of his former home, as documented by historian and journalist <strong>Raúl Porto Cabrales</strong>—who also recorded the oral precedent of <strong>1874</strong> in Marialabaja (where Cuban Francisco Balmaceda allegedly built a field for his sugar mill workers)—demonstrating how ports remained the main gateway for modern sports into the country.<sup>5,6,8</sup>"
     ]
   },
   {
@@ -185,21 +189,21 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     }],
     editorialGallery: [
       {
-        url: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Colegio_Mayor_San_Bartolom%C3%A9_-_Bogot%C3%A1.jpg",
-        caption: "Claustro del Colegio Mayor de San Bartolomé. Élite, disciplina e Iglesia.",
-        caption_en: "Cloister of the Colegio Mayor de San Bartolome. Elite, discipline, and Church.",
+        url: "/galeria/san-bartolome-1868.jpg",
+        caption: "Claustro del Colegio Mayor de San Bartolomé (1868). Élite, disciplina e Iglesia.",
+        caption_en: "Cloister of the Colegio Mayor de San Bartolome (1868). Elite, discipline, and Church.",
         credit: "Wikimedia Commons"
       },
       {
-        url: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Swedish_gymnastics_in_the_1890s.jpg",
-        caption: "Jóvenes estudiantes formados durante gimnasia de época, reflejando el rigor del Decreto 419.",
-        caption_en: "Young students lined up during period gymnastics, reflecting the rigor of Decree 419.",
+        url: "/galeria/gimnasia-sueca.jpg",
+        caption: "Estudiantes formados durante gimnasia de época, reflejando el rigor del Decreto 419.",
+        caption_en: "Students lined up during period gymnastics, reflecting the rigor of Decree 419.",
         credit: "Wikimedia Commons"
       },
       {
-        url: "https://upload.wikimedia.org/wikipedia/commons/3/36/Ni%C3%B1os_soldados_en_la_Guerra_de_los_Mil_D%C3%ADas.jpg",
-        caption: "La niñez en la Guerra de los Mil Días. La gimnasia fungió como civilizadora posconflicto.",
-        caption_en: "Childhood in the Thousand Days' War. Gymnastics served as a post-conflict civilizer.",
+        url: "/galeria/reclutamiento-bogota-1900.jpg",
+        caption: "Reclutamiento en Bogotá durante la Guerra de los Mil Días (1900). La gimnasia fungió como civilizadora posconflicto.",
+        caption_en: "Recruiting in Bogota during the Thousand Days' War (1900). Gymnastics served as a post-conflict civilizer.",
         credit: "Wikimedia Commons"
       }
     ],
@@ -445,7 +449,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     termEndYear: "1938",
     name: "Alfonso Lopez Pumarejo",
     shortDescription: "Revolucion en Marcha y el estadio universitario.",
-    image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Alfonso_L%C3%B3pez_Pumarejo.jpg",
+    image: "/presidentes/Alfonso_López_Pumarejo.jpg",
     paragraphs: [
       "Alfonso López Pumarejo asumió la presidencia en <strong>1934</strong> como el segundo mandatario de la <strong>República Liberal</strong>, impulsando la <strong>Revolución en Marcha</strong>, un ambicioso programa de reformas sociales, tributarias y constitucionales que modernizó el Estado colombiano<sup>1,3</sup>.",
       "Su gobierno promovió el deporte como un derecho social y no como un privilegio de élites. Bajo su mandato se construyó el <strong>Estadio Alfonso López</strong> en la Ciudad Universitaria de la Universidad Nacional (1936), el primer escenario deportivo público integrado a un campus educativo<sup>2</sup>.",
@@ -453,7 +457,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "Aunque el campeonato profesional no llegaría hasta 1948, durante el gobierno de López Pumarejo se consolidaron bases institucionales y de infraestructura clave: estadios públicos, organización federativa incipiente y una creciente cultura futbolera popular que llenaba las tribunas de los escenarios recién inaugurados."
     ],
     editorialImage: [{
-      url: "https://upload.wikimedia.org/wikipedia/commons/5/5b/Estadio_Alfonso_L%C3%B3pez.jpg",
+      url: "/galeria/estadio-alfonso-lopez-unal.jpg",
       caption: "Estadio Alfonso López en la Universidad Nacional, construido durante su gobierno (1936).",
       credit: "Wikimedia Commons",
       caption_en: "Alfonso Lopez Stadium at the National University, built during his administration (1936)."
@@ -645,7 +649,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "La <strong>Seleccion Colombia</strong> clasifica a su primer <strong>Mundial</strong> con <strong>Adolfo Pedernera</strong> como tecnico y figura del <em>Dorado</em><sup>1,2</sup>.",
       "En la eliminatoria vence a <strong>Peru</strong> y viaja a <strong>Arica</strong>, sede inicialmente asignada al rival y ciudad fronteriza entre <strong>Chile</strong> y <strong>Peru</strong><sup>2</sup>.",
       "El partido más recordado es el <strong>4-4</strong> contra la <strong>URSS</strong>, campeón de Europa: Colombia le marca cuatro goles a <strong>Lev Yashin</strong>, el mejor arquero del momento. En una época en que la sigla <strong>CCCP</strong> (Union Sovietica) era leida popularmente como <em>Con Colombia Casi Perdemos</em>, la seleccion colombiana estuvo a punto de imponerse en un encuentro que trascendio lo deportivo. En el siguiente partido, <strong>Yugoslavia</strong>, también comunista, nos derrotaria <strong>5-0</strong>, cerrando una participación marcada por el contraste entre la gesta frente a la URSS y la dura realidad contra otro bloque del Este<sup>2</sup>.",
-      "En plena <strong>Guerra Fria</strong>, la prensa y las caricaturas convierten el encuentro en un <strong>relato político</strong> de Colombia frente al comunismo, y el Estado se apropia de la hazaña deportiva para reforzar su proyecto<sup>1</sup>."
+      "En plena <strong>Guerra Fria</strong>, la prensa y las caricaturas convierten el encuentro en un <strong>relato político</strong> de Colombia frente al comunismo, y el Estado se apropia de la hazaña deportiva para reforzar su proyecto<sup>1</sup>.",
+      "Ese uso ideológico quedó inmortalizado en la reacción del presidente electo <strong>Guillermo León Valencia</strong> (1962-1966), quien tras el 4-4 ante la URSS declaró: <em>«fue un triunfo de la democracia sobre el totalitarismo»</em>. Cuatro días después, luego de la derrota 5-0 frente a Yugoslavia, el jefe de deportes de <em>El Espectador</em>, <strong>Mike Forero Nougués</strong>, respondió con ironía titulando: <em>«Fue un triunfo del totalitarismo sobre la democracia»</em><sup>3,4</sup>."
     ],
     editorialImage: [{
       url: "/lleras-urrsss.png",
@@ -673,6 +678,14 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Copa Mundial de Futbol 1962 (Wikipedia)",
         url: "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1962"
+      },
+      {
+        label: "60 años de Arica 1962: la locura por el 4-4 ante la URSS (Comité Olímpico Colombiano)",
+        url: "https://olimpicocol.co/web/60-anos-de-arica-1962-iv-la-locura-por-el-4-4-ante-la-union-sovietica/"
+      },
+      {
+        label: "Guillermo León Valencia (Wikipedia)",
+        url: "https://es.wikipedia.org/wiki/Guillermo_Le%C3%B3n_Valencia"
       }
     ],
     name_en: "Alberto Lleras Camargo",
@@ -681,7 +694,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "The <strong>Colombian National Team</strong> qualifies for its first <strong>World Cup</strong> with <strong>Adolfo Pedernera</strong>, a star from the <em>Dorado</em>, as coach.<sup>1,2</sup>",
       "In the qualifiers, they defeated <strong>Peru</strong> and traveled to <strong>Arica</strong>, a venue initially assigned to their rival and a border city between <strong>Chile</strong> and <strong>Peru</strong>.<sup>2</sup>",
       "The most remembered match is the <strong>4-4</strong> against the <strong>USSR</strong>, the European champion: Colombia scores four goals against <strong>Lev Yashin</strong>, the best goalkeeper at the time. In an era when the acronym <strong>CCCP</strong> (Soviet Union) was popularly read as <em>Con Colombia Casi Perdemos (With Colombia We Almost Lost)</em>, the Colombian team nearly prevailed in a match that transcended sports. In the next game, <strong>Yugoslavia</strong>, also communist, defeated us <strong>5-0</strong>, putting an end to a run defined by the stark contrast between the feat against the USSR and the harsh reality against another Eastern Bloc nation.<sup>2</sup>",
-      "Amidst the <strong>Cold War</strong>, the press and cartoons turned the match into a <strong>political narrative</strong> of Colombia standing against communism, and the State appropriated the sports achievement to bolster its project.<sup>1</sup>"
+      "Amidst the <strong>Cold War</strong>, the press and cartoons turned the match into a <strong>political narrative</strong> of Colombia standing against communism, and the State appropriated the sports achievement to bolster its project.<sup>1</sup>",
+      "That ideological framing was immortalized by president-elect <strong>Guillermo León Valencia</strong> (1962–1966), who after the 4-4 draw against the USSR declared: <em>\"it was a triumph of democracy over totalitarianism\"</em>. Four days later, following the 5-0 defeat to Yugoslavia, <em>El Espectador</em> sports editor <strong>Mike Forero Nougués</strong> ironically replied with the headline: <em>\"It was a triumph of totalitarianism over democracy\"</em>.<sup>3,4</sup>"
     ]
   },
   {
@@ -759,7 +773,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "El episodio se convierte en un profundo <strong>debate nacional</strong>: para muchos, fue una vergüenza ser el único país en claudicar ante un Mundial asignado; para otros, una postura loable de dignidad nacional frente a imposiciones y <strong>prioridades internas</strong>.",
       "Durante su gobierno, el valiente ministro de Justicia, <strong>Rodrigo Lara Bonilla</strong>, se atreve a denunciar lo que en la calle ya era <em>vox populi</em>: la masiva penetración de dineros del <strong>narcotráfico</strong> en los equipos del fútbol colombiano. En una célebre conferencia de prensa, Lara acusa a equipos como <strong>Atlético Nacional, Millonarios, Santa Fe, Medellín, América y Pereira</strong> de recibir dineros sucios<sup>3,4,5</sup>.",
       "Iniciaba así el llamado <strong>\"segundo Dorado\"</strong> o <strong>narcofútbol</strong>, una época brutal donde los capos lavaban dinero, competían inflando nóminas y gozaban del favor popular en los estadios. <strong>Gonzalo Rodríguez Gacha</strong> financió a Millonarios, y <strong>Hernán Botero</strong>, histórico accionista de Nacional, se convirtió durante este cuatrienio en el primer colombiano extraditado a Estados Unidos<sup>6</sup>.",
-      "Como un intento de lavar la mancha internacional tras renunciar al Mundial, en <strong>1985</strong> el periodismo (liderado por figuras como Daniel Samper Pizano) promovió enérgicamente que la Selección abandonara el color \"zapote\" para vestirse con los colores patrios. Así, la icónica camiseta <strong>tricolor (amarillo, azul y rojo)</strong> fue presentada oficialmente el <strong>8 de febrero de 1985</strong>, curiosamente modelada en su lanzamiento por la actriz <strong>Amparo Grisales</strong>, inaugurando el moderno nacionalismo futbolero colombiano<sup>7</sup>."
+      "Como un intento de lavar la mancha internacional tras renunciar al Mundial, en <strong>1985</strong> una comisión de notables y periodistas (integrada por figuras como <strong>Daniel Samper Pizano</strong>, <strong>Alberto Casas</strong> y <strong>Carlos Cure</strong>) promovió que la Selección abandonara el color \"zapote\" para vestirse con los colores patrios. Así, la icónica camiseta <strong>tricolor (amarillo, azul y rojo)</strong> diseñada por <strong>María Elvira Pardo</strong> fue presentada oficialmente el <strong>8 de febrero de 1985</strong>, modelada en su lanzamiento por la actriz <strong>Amparo Grisales</strong>, inaugurando el moderno nacionalismo futbolero colombiano<sup>7,8</sup>."
     ],
     editorialGallery: [
       {
@@ -806,16 +820,20 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Seleccion de futbol de Colombia (Wikipedia)",
         url: "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Colombia"
+      },
+      {
+        label: "La camiseta, una historia que se lleva en la piel (El Colombiano)",
+        url: "https://www.elcolombiano.com/historico/la_camiseta_una_historia_que_se_lleva_en_la_piel-PYEC_265820"
       }
     ],
     name_en: "Belisario Betancur",
     shortDescription_en: "Rejection of the '86 World Cup, Rodrigo Lara, and narco-football.",
     paragraphs_en: [
-      "In <strong>1974</strong>, through Alfonso Senior's efforts, Colombia had won FIFA's bid to host the <strong>1986 World Cup</strong>. But in <strong>1983</strong>, the government of <strong>Belisario Betancur</strong> relinquished the right to organize it. In a dramatic televised <em>presidential address</em>, he justified his historic decision by arguing that the <strong>excessive costs</strong> demanded by FIFA should not be paid in a country that needed schools and hospitals.<sup>2</sup>",
+      "In <strong>1974</strong>, through Alfonso Senior's efforts, Colombia had won FIFA's bid to host the <strong>1986 World Cup</strong>. But in <strong>1983</strong>, the government of <strong>Belisario Betancur</strong> relinquished the right to organize it. In a dramatic televised <em>presidential address</em>, he justified his historic decision by arguing that the <strong>excessive costs</strong> demanded by FIFA should not be paid in a country that needed schools and hospitals.<sup>1,2</sup>",
       "The episode became a profound <strong>national debate</strong>: for many, it was a shameful disgrace to be the only country to ever back down from hosting a World Cup; for others, a laudable stance of national dignity against international impositions and regarding <strong>internal priorities</strong>.",
       "During his government, the brave Minister of Justice, <strong>Rodrigo Lara Bonilla</strong>, dared to denounce what was already <em>vox populi</em> on the streets: the massive penetration of <strong>narco-trafficking</strong> money into Colombian football teams. In a famous press conference, Lara directly accused teams like <strong>Atlético Nacional, Millonarios, Santa Fe, Medellín, América, and Pereira</strong> of receiving dirty cartel money.<sup>3,4,5</sup>",
       "Thus began the so-called <strong>\"second Dorado\"</strong> or <strong>narco-football</strong>, a brutal era where mobsters laundered money, competed by inflating rosters, and enjoyed popular favor in stadiums. <strong>Gonzalo Rodríguez Gacha</strong> financed Millonarios, and <strong>Hernán Botero</strong>, a historic shareholder of Nacional, became the first Colombian extradited to the United States for money laundering during this four-year term.<sup>6</sup>",
-      "As an attempt to wash away the international stain after rejecting the World Cup, in <strong>1985</strong> sports journalism (led by figures like Daniel Samper Pizano) strongly promoted that the National Team abandon the orange color to dress in the colors of the national flag. Thus, the iconic <strong>tricolor jersey (yellow, blue, and red)</strong> was officially presented on <strong>February 8, 1985</strong>, curiously modeled at its launch by actress <strong>Amparo Grisales</strong>, inaugurating modern Colombian football nationalism.<sup>7</sup>"
+      "As an attempt to wash away the international stain after rejecting the World Cup, in <strong>1985</strong> a commission of notables and journalists (including <strong>Daniel Samper Pizano</strong>, <strong>Alberto Casas</strong>, and <strong>Carlos Cure</strong>) promoted that the National Team abandon the orange color to dress in the colors of the national flag. Thus, the iconic <strong>tricolor jersey (yellow, blue, and red)</strong> designed by <strong>María Elvira Pardo</strong> was officially presented on <strong>February 8, 1985</strong>, modeled at its launch by actress <strong>Amparo Grisales</strong>, inaugurating modern Colombian football nationalism.<sup>7,8</sup>"
     ]
   },
   {
@@ -827,22 +845,18 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     shortDescription: "Narcoterrorismo, clímax de los carteles y gloria internacional.",
     image: "/presidentes/Virgilio_Barco_Vargas.jpg",
     paragraphs: [
-      "Virgilio Barco asume la presidencia en el contexto de mayor derramamiento de sangre por causas del <strong>narcoterrorismo</strong> en la historia del país, enfrentándose directamente a los capos tras la ola de magnicidios<sup>1</sup>.",
+      "Virgilio Barco asume la presidencia en el contexto de mayor derramamiento de sangre por causas del <strong>narcoterrorismo</strong> en la historia del país, enfrentándose directamente a los capos tras la ola de magnicidios, en un mandato marcado por el deterioro de su salud cerebrovascular y el protagonismo de su ministro de Gobierno, <strong>César Gaviria</strong><sup>1</sup>.",
       "Su mandato atestiguó cómo los carteles escalaron su guerra hacia la sociedad civil y también hacia las canchas de fútbol, dominando los equipos. En <strong>1988</strong>, el árbitro antioqueño <strong>Armando Pérez</strong> fue <strong>secuestrado</strong> durante 20 horas en plenas finales y dejado en libertad con un mensaje macabro de los capos a los referís: \"Si los árbitros siguen parcializados, serán borrados\"<sup>3,4</sup>.",
       "La advertencia se cumplió trágicamente. En <strong>noviembre de 1989</strong>, tras un pito polémico en Medellín donde empataron el local (DIM) y el visitante (América de Cali, de propiedad confesa del Cartel de Cali), sicarios asesinaron con nueve disparos al árbitro asistente <strong>Alvaro Ortega</strong>. Tras este asesinato, el presidente de la Dimayor y el Gobierno tomaron la decisión de <strong>suspender indefinidamente el campeonato profesional de 1989 y declararlo desierto</strong>, en un hecho inédito y triste.<sup>2</sup>",
       "Dolorosamente, este cuatrienio bañado en sangre coincidió milimétricamente con el momento de mayor gloria histórica del país a nivel de clubes y mayores gestas de la selección. En ese mismo y lúgubre <strong>1989</strong>, <strong>Atlético Nacional</strong> logró la primera <strong>Copa Libertadores de América</strong> para Colombia. A las pocas semanas, la Selección Colombia se ganaba su boleto para  Mundial de Italia 90, quebrando una racha de 28 años seguidos de frustraciones dolorosas<sup>5</sup>.",
-      "El fútbol se transfiguró así bajo Virgilio Barco: por un lado era la expresión máxima del triunfo frente a un pueblo anestesiado por el dolor para alegrar las almas el fin de semana, pero a la vez operó como la fachada más cínica para el lavado de dinero y la demostración de invencibilidad y medir egos entre los narcotraficantes antioqueños y caleños que desangraban al país."
+      "El fútbol se transfiguró así bajo Virgilio Barco: por un lado era la expresión máxima del triunfo frente a un pueblo anestesiado por el dolor para alegrar las almas el fin de semana, pero a la vez operó como la fachada más cínica para el lavado de dinero y la demostración de invencibilidad y medir egos entre los narcotraficantes antioqueños y caleños que desangraban al país.",
+      "Como anécdota previa a su presidencia, el <strong>9 de octubre de 1966</strong>, siendo alcalde mayor de Bogotá, Barco recibió al astronauta estadounidense <strong>Neil Armstrong</strong> (tres años antes de pisar la Luna) y lo acompañó al estadio El Campín para presenciar un partido entre <strong>Independiente Santa Fe y América de Cali</strong>, donde la comitiva espacial participó en el protocolo previo del encuentro<sup>6</sup>."
     ],
     editorialGallery: [
       {
         url: "https://futbolete.com/wp-content/uploads/2019/07/armstrong-y-gordon-santa-fe-america-en-el-estadio-el-campin.jpg",
         caption: "Armstrong y Gordon Santa Fe vs América en el Estadio El Campin",
         credit: "Futbolete"
-      },
-      {
-        url: "https://www.eltiempo.com/files/article_content/uploads/2019/11/15/5d4a6a4f5a225_0.jpeg",
-        caption: "Álvaro Ortega, árbitro asesinado en diciembre de 1989",
-        credit: "El Tiempo - Archivo"
       }
     ],
     sources: [
@@ -866,15 +880,20 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         label: "Influencia del narcotráfico en el fútbol colombiano (Wikipedia)",
         url: "https://es.wikipedia.org/wiki/Influencia_del_narcotr%C3%A1fico_en_el_f%C3%BAtbol_colombiano"
       },
+      {
+        label: "La relación entre el fútbol colombiano y el hombre en la Luna (Canal 1)",
+        url: "https://canal1.com.co/noticias/uno-dos-tres/uno-la-relacion-que-existe-entre-el-futbol-colombiano-y-el-hombre-en-la-luna/"
+      }
     ],
     name_en: "Virgilio Barco",
     shortDescription_en: "Narco-terrorism, climax of the cartels, and international glory.",
     paragraphs_en: [
-      "Virgilio Barco assumes the presidency in the context of the greatest bloodbath caused by <strong>narco-terrorism</strong> in the country's history, directly confronting the capos following a wave of magnicidios.<sup>1</sup>",
+      "Virgilio Barco assumes the presidency in the context of the greatest bloodbath caused by <strong>narco-terrorism</strong> in the country's history, directly confronting the capos following a wave of assassinations, during a term marked by his declining cerebrovascular health and the prominence of his Minister of Government, <strong>César Gaviria</strong>.<sup>1</sup>",
       "His term witnessed how the cartels escalated their war against civil society and also into football stadiums, dominating the teams. In <strong>1988</strong>, the Antioquian referee <strong>Armando Perez</strong> was <strong>kidnapped</strong> for 20 hours in the middle of the championship finals, only to be released with a macabre message from the capos to all referees: \"If referees remain biased, they will be eliminated\".<sup>3,4</sup>",
       "The warning was tragically fulfilled. In <strong>November 1989</strong>, after a controversial call in a match in Medellin where the home team (DIM) tied the visitors (América de Cali, admittedly owned by the Cali Cartel), hitmen assassinated linesman <strong>Alvaro Ortega</strong> with nine shots. Following this murder, the president of Dimayor and the government took the unheralded and sad decision to <strong>indefinitely suspend the 1989 professional championship and declare it vacant</strong>.<sup>2</sup>",
       "Painfully, this blood-soaked four-year period coincided millimeter by millimeter with the country's greatest historical sporting glory. In that very same grim year of <strong>1989</strong>, <strong>Atlético Nacional</strong> won the very first <strong>Copa Libertadores de America</strong> for Colombia. Within a few weeks, the Colombian National Team earned its ticket to the Italy 90 World Cup, breaking a streak of 28 consecutive years of painful frustrations.<sup>5</sup>",
-      "Football thus transfigured itself under Virgilio Barco: on one hand, it was the ultimate expression of triumph to bring joy on the weekends to a public anesthetized by grief, but at the same time, it operated as the most cynical front for money laundering and massive ego battles among the narco-criminals from Cali and Medellín who were bleeding the country dry."
+      "Football thus transfigured itself under Virgilio Barco: on one hand, it was the ultimate expression of triumph to bring joy on the weekends to a public anesthetized by grief, but at the same time, it operated as the most cynical front for money laundering and massive ego battles among the narco-criminals from Cali and Medellín who were bleeding the country dry.",
+      "As an anecdote prior to his presidency, on <strong>October 9, 1966</strong>, while serving as Mayor of Bogotá, Barco welcomed US astronaut <strong>Neil Armstrong</strong> (three years before the Moon landing) and accompanied him to El Campín stadium for a match between <strong>Independiente Santa Fe and América de Cali</strong>, where the space delegation took part in the pre-match protocol.<sup>6</sup>"
     ]
   },
   {
@@ -913,12 +932,6 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         url: "/17207325130120.jpg",
         caption: "Imagen adicional del ciclo 1993-1994.",
         credit: "Archivo"
-      },
-      {
-        url: "https://upload.wikimedia.org/wikipedia/commons/9/99/Andres_Escobar_1990.jpg",
-        caption: "Andrés Escobar, defensor de la Selección Colombia, asesinado en julio de 1994.",
-        credit: "Wikimedia Commons",
-        caption_en: "Andres Escobar, Colombia national team defender, murdered in July 1994."
       }
     ],
     sources: [
@@ -978,7 +991,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "En <strong>1994</strong>, Ernesto Samper gana las elecciones presidenciales. Su campaña y posterior gobierno quedan totalmente marcados y deslegitimados por las pruebas de <strong>financiación del Cartel de Cali</strong> a su campaña, escándalo judicial que pasó a la historia como el <strong>Proceso 8000</strong><sup>1,2,4,5</sup>.",
       "Las sombras de la ilegalidad y la crisis institucional permearon el fútbol desde sus más altas esferas. Se comprobó que el Cartel de Cali, que sostenía hegemónicamente al equipo América, ejerció un control desmedido sobre la <strong>Federación Colombiana de Futbol</strong>, instaurando a sus aliados de confianza en la cúpula dirigencial<sup>6,7</sup>.",
       "El nivel de penetración corporativa de los capos sobre las estrellas era descarado: en los primeros años de los noventas, figuras de la Selección eran frecuentemente invitados a las fincas de los hermanos <strong>Rodríguez Orejuela</strong>, recibiendo premios y onerosos regalos fuera del marco legal deportivo.",
-      "La podredumbre estalló oficialmente cuando el mismísimo presidente de la Federación, <strong>Juan José Bellini</strong>, hombre clave en todo este andamiaje, fue capturado en <strong>1995</strong>, acusado de ser testaferro del Cartel de Cali y juzgado por <strong>lavado de activos</strong><sup>8</sup>.",
+      "La podredumbre estalló oficialmente cuando el mismísimo presidente de la Federación, <strong>Juan José Bellini</strong>, hombre clave en todo este andamiaje, fue capturado en <strong>1995</strong>, acusado de ser testaferro del Cartel de Cali y juzgado por <strong>lavado de activos</strong>; tras cumplir su condena, regresó al entorno del fútbol como asesor de clubes y directivos<sup>8</sup>.",
       "El evento más trágico de esta simbiosis entre narcotráfico y fútbol ocurrió semanas antes de que Samper asumiera el poder. En julio de <strong>1994</strong>, días después del Mundial de Estados Unidos, el defensor de la Selección Colombia <strong>Andrés Escobar</strong> fue asesinado a la salida de un bar en Medellín. Su único delito visible: haber anotado un autogol ante Estados Unidos en la derrota 2-1 que eliminó a Colombia. Aunque el asesino material, Humberto Muñoz, era un escolta vinculado al narcotráfico, la autoría intelectual del crimen y su conexión con apuestas ilegales de los carteles sobre la participación colombiana nunca fueron esclarecidas judicialmente. El homicidio de Escobar se convirtió en el <strong>símbolo más perdurable</strong> de hasta dónde había penetrado el narcotráfico en el fútbol colombiano, y el caso marcó la opinión pública internacional justo cuando Samper iniciaba su mandato<sup>9</sup>.",
       "Durante la presidencia de Samper, el fútbol colombiano vivió su peor resaca y caída institucional. Eliminados catastróficamente del Mundial de 1998 en primera ronda en medio de escándalos internos de los jugadores, huérfanos de recambio generacional y sumidos en procesos judiciales que espantaron a anunciantes y patrocinios limpios, ratificando el final melancólico de una época oscura."
     ],
@@ -1043,7 +1056,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "In <strong>1994</strong>, Ernesto Samper wins the presidential elections. His campaign and subsequent government are completely marked and delegitimized by evidence of <strong>funding from the Cali Cartel</strong>, a judicial scandal that went down in history as <strong>Process 8000</strong>.<sup>2,4,5</sup>",
       "The shadows of illegality and institutional crisis permeated football from its highest echelons. It was proven that the Cali Cartel, which hegemonically supported the America team, exercised direct control over the <strong>Colombian Football Federation</strong>, installing its trusted allies in the top leadership.<sup>6,7</sup>",
       "The degree of corporate penetration by the capos over the star players was brazen: in the early nineties, National Team players were frequently invited to the estates of the <strong>Rodriguez Orejuela</strong> brothers, receiving cash prizes and extravagant gifts outside the legal sporting framework.",
-      "The rot officially exploded when the very president of the Federation, <strong>Juan Jose Bellini</strong>, a key man in this dark scaffolding, was captured in <strong>1995</strong>, accused of being a frontman for the Cali Cartel and tried for <strong>money laundering</strong>.<sup>8</sup>",
+      "The rot officially exploded when the very president of the Federation, <strong>Juan Jose Bellini</strong>, a key man in this dark scaffolding, was captured in <strong>1995</strong>, accused of being a frontman for the Cali Cartel and tried for <strong>money laundering</strong>; after serving his sentence, he returned to football circles as an advisor to clubs and executives.<sup>8</sup>",
       "The most tragic event of this symbiosis between drug trafficking and football occurred weeks before Samper took office. In July <strong>1994</strong>, days after the World Cup in the United States, Colombia defender <strong>Andres Escobar</strong> was murdered outside a bar in Medellin. His only visible crime: having scored an own goal against the United States in the 2-1 defeat that eliminated Colombia. Although the material killer, Humberto Muñoz, was a bodyguard linked to drug trafficking, the intellectual authorship of the crime and its connection to illegal cartel betting on Colombia's World Cup participation were never judicially clarified. Escobar's murder became the <strong>most enduring symbol</strong> of how deeply drug trafficking had penetrated Colombian football, and the case marked international public opinion just as Samper was beginning his term.<sup>9</sup>",
       "During Samper's presidency, Colombian football experienced its worst hangover and institutional collapse. Eliminated catastrophically from the 1998 World Cup in the first round amidst internal player scandals, orphaned of a generational renewal, and submerged in judicial proceedings that scared away clean sponsors and advertising, confirming the melancholic end of a dark era."
     ]
@@ -1061,8 +1074,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "Agobiado por una brutal escalada de la guerra en campos y ciudades y la falta de resultados concretos, Pastrana se aferró desesperadamente a un mega evento deportivo para intentar mostrar internacionalmente una imagen de un país viable, exigiendo hasta las últimas consecuencias albergar la <strong>Copa América 2001</strong><sup>1,2</sup>.",
       "La realización del torneo pendió de un hilo escasas semanas antes de la inauguración debido al secuestro del vicepresidente de la <strong>Federación Colombiana de Futbol</strong>, sumado a una racha de atentados con bomba en las principales ciudades capitales organizadoras.",
       "La Conmebol llegó de hecho a cancelar temporalmente la sede. Solo el poderoso e inédito lobby diplomático (Pastrana llegó a viajar personalmente a Paraguay a exigir mantener la localía), logró revertir el fallo. Ante las amenazas reales a la delegación deportiva, <strong>Argentina</strong> —a través de su sindicato de futbolistas (Futbolistas Argentinos Agremiados)— se rehusó a viajar por considerar que no había garantías de seguridad suficientes para sus jugadores, forzando la inclusión a las prisas de la selección de Honduras para no estropear el calendario<sup>3,4</sup>.",
-      "Aislado del rechazo sudamericano, Colombia organizó logísticamente la Copa y, futbolísticamente dominó coronándose en Bogotá <strong>campeón invicto y sin recibir un solo gol en todo el campeonato</strong>, con un espectacular Óscar Córdoba custodiando el pórtico.",
-      "La maltrecha imagen del Ejecutivo exprimió cada foto de la plataforma: ataviado despojado de protocolo con una camiseta con su nombre impreso, Pastrana entregó con sus manos la bandeja de plata al capitán Córdoba tras doblegar por la mínima diferencia de 1-0 a México en El Campín. Fue la gloria suprema del fútbol colombiano mayores en toda su historia, operando simultáneamente como el sedante masivo a un pueblo que atestiguaba en silencio y frustración la muerte clínica de un proceso de paz fallido<sup>5</sup>."
+      "Aislado del rechazo sudamericano, Colombia organizó logísticamente la Copa y, futbolísticamente dominó coronándose en Bogotá <strong>campeón invicto y sin recibir un solo gol en todo el campeonato</strong>, con un espectacular <strong>Óscar Córdoba</strong> custodiando el pórtico y <strong>Víctor Hugo Aristizábal</strong> como goleador del certamen con seis anotaciones<sup>2</sup>.",
+      "La maltrecha imagen del Ejecutivo exprimió cada foto de la plataforma: ataviado con una camiseta de la Selección con su nombre impreso y acompañado en la tarima por el alcalde de Bogotá <strong>Antanas Mockus</strong>, Pastrana levantó el trofeo que le cedió el capitán <strong>Iván Ramiro Córdoba</strong>, autor del gol 1-0 frente a México en la final de El Campín. Fue la gloria suprema del fútbol colombiano de mayores en toda su historia, operando simultáneamente como el sedante masivo a un pueblo que atestiguaba en silencio y frustración la muerte clínica de un proceso de paz fallido<sup>2,5</sup>."
     ],
     editorialGallery: [
       {
@@ -1120,8 +1133,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "Overwhelmed by a brutal escalation of war in the countryside and cities, and lacking concrete results, Pastrana clung desperately to a mega sporting event to attempt to project a viable image of the country internationally, demanding at all costs to host the <strong>2001 Copa America</strong>.<sup>2</sup>",
       "The tournament's realization hung by a thread a few weeks before the opening due to the kidnapping of the vice president of the <strong>Colombian Football Federation</strong>, coupled with a string of bombings in the main host capital cities.",
       "CONMEBOL indeed temporarily canceled the hosting rights. Only powerful and unprecedented diplomatic lobbying (Pastrana traveled personally to Paraguay to demand keeping the venue) managed to reverse the ruling. Given the real threats to the sporting delegation, <strong>Argentina</strong> —through its players' union (Futbolistas Argentinos Agremiados)— refused to travel on security grounds, forcing the rushed inclusion of the Honduras national team to save the schedule.<sup>3,4</sup>",
-      "Isolated from South American rejection, Colombia logistically organized the Cup and dominated on the pitch, crowning itself in Bogota as the <strong>undefeated champion without conceding a single goal in the entire tournament</strong>, with a spectacular Oscar Córdoba guarding the net.",
-      "The battered image of the Executive squeezed every possible photo-op from the platform: dressed informally in a jersey bearing his printed name, Pastrana personally handed the silver tray to captain Córdoba after narrowly defeating Mexico 1-0 in El Campín. It was the supreme glory of Colombian senior football in its entire history, operating simultaneously as a massive sedative for a people silently witnessing the clinical death of a failed peace process.<sup>5</sup>"
+      "Isolated from South American rejection, Colombia logistically organized the Cup and dominated on the pitch, crowning itself in Bogota as the <strong>undefeated champion without conceding a single goal in the entire tournament</strong>, with a spectacular <strong>Oscar Córdoba</strong> guarding the net and <strong>Víctor Hugo Aristizábal</strong> finishing as the tournament's top scorer with six goals.<sup>2</sup>",
+      "The battered image of the Executive squeezed every possible photo-op from the platform: dressed in a National Team jersey bearing his printed name and joined on stage by Bogota mayor <strong>Antanas Mockus</strong>, Pastrana lifted the trophy handed to him by captain <strong>Iván Ramiro Córdoba</strong>, who scored the 1-0 winner against Mexico in the final at El Campín. It was the supreme glory of Colombian senior football in its entire history, operating simultaneously as a massive sedative for a people silently witnessing the clinical death of a failed peace process.<sup>2,5</sup>"
     ]
   },
   {
@@ -1135,7 +1148,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     paragraphs: [
       "Se recuerdan menos imágenes de <strong>Uribe</strong> metiendose con el fútbol que de <strong>Gaviria</strong>, <strong>Pastrana</strong> o <strong>Belisario</strong>, pero el relato subraya que <strong>Uribe</strong> si tuvo mucho que ver con el deporte<sup>1</sup>.",
       "Durante su gestion se hicieron los <strong>Juegos Bolivarianos 2005</strong><sup>2</sup>, los <strong>Centroamericanos y del Caribe 2006</strong><sup>3</sup> y los <strong>Suramericanos 2010</strong><sup>4</sup>, todos en <strong>Medellín</strong>, con balance exitoso; aún así, parecia que Uribe no tenía nada que ver con el fútbol.",
-      "La imagen clave es <strong>2010</strong>: el presidente Uribe recibiendo la camiseta del <strong>Real Madrid</strong>.",
+      "La imagen clave es <strong>2010</strong>: el presidente Uribe recibiendo la camiseta del <strong>Real Madrid</strong><sup>8</sup>.",
       "La escena sugiere que quien la entrega es <strong>Florentino Pérez</strong> como presidente, cuando en ese momento era el <strong>maximo accionista</strong>.",
       "El relato explica que <strong>Alvaro Uribe Velez</strong> abrio la puerta para que los negocios de la empresa <strong>Actividades de Construccion y Servicios (ACS)</strong> crecieran en Colombia; el dueno de ACS es <strong>Florentino Pérez</strong><sup>5,6</sup>.",
       "Desde <strong>1997</strong>, cuando Uribe era gobernador de <strong>Antioquia</strong>, Florentino Pérez empezo a invertir en infraestructura en el país.",
@@ -1180,14 +1193,18 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Ley 1445 de 2011 - Formalización clubes (SUIN-Juriscol)",
         url: "https://www.suin-juriscol.gov.co/viewDocument.asp?id=1675326"
+      },
+      {
+        label: "Álvaro Uribe y su referencia al Real Madrid (Canal 1)",
+        url: "https://canal1.com.co/entretenimiento/virales/alvaro-uribe-sorprende-al-referirse-al-real-madrid-y-su-decimoquinta-champions-league/"
       }
     ],
     name_en: "Alvaro Uribe Velez",
     shortDescription_en: "Sporting events and football diplomacy.",
     paragraphs_en: [
-      "Fewer images are remembered of <strong>Uribe</strong> dealing directly with football than of <strong>Gaviria</strong>, <strong>Pastrana</strong>, or <strong>Belisario</strong>, but the narrative stresses that <strong>Uribe</strong> indeed had much to do with sports.",
+      "Fewer images are remembered of <strong>Uribe</strong> dealing directly with football than of <strong>Gaviria</strong>, <strong>Pastrana</strong>, or <strong>Belisario</strong>, but the narrative stresses that <strong>Uribe</strong> indeed had much to do with sports.<sup>1</sup>",
       "During his administration, the <strong>2005 Bolivarian Games</strong><sup>2</sup>, the <strong>2006 Central American and Caribbean Games</strong><sup>3</sup>, and the <strong>2010 South American Games</strong><sup>4</sup> were held, all in <strong>Medellín</strong>, with successful outcomes; yet, it seemed Uribe had nothing to do with football.",
-      "The key image is from <strong>2010</strong>: President Uribe receiving a <strong>Real Madrid</strong> jersey.",
+      "The key image is from <strong>2010</strong>: President Uribe receiving a <strong>Real Madrid</strong> jersey.<sup>8</sup>",
       "The scene suggests the one handing it over is <strong>Florentino Perez</strong> as president, when at that time he was merely the <strong>largest shareholder</strong>.",
       "The story explains that <strong>Alvaro Uribe Velez</strong> opened the door for the businesses of the company <strong>Actividades de Construcción y Servicios (ACS)</strong> to grow in Colombia; the owner of ACS is <strong>Florentino Perez</strong>.<sup>5,6</sup>",
       "Since <strong>1997</strong>, when Uribe was governor of <strong>Antioquia</strong>, Florentino Perez began investing in infrastructure in the country.",
@@ -1211,7 +1228,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "La foto inicial de su relación con la alta dirigencia ocurrió en julio de <strong>2011</strong>. Con Santos en la presidencia, Colombia ofició como anfitriona del <strong>Mundial Juvenil Sub-20</strong><sup>4</sup>. Las postales de ese año muestran a Santos inaugurando el certamen en la grama de <strong>El Campín</strong> sonriendo junto al intocable <strong>Sepp Blatter</strong> y a <strong>Luis Bedoya</strong> presidendo la Federación; años después, las cabezas de estos dos saltarían internacionalmente al ser cerebros confesos del escándalo global conocido como el <strong>FIFA Gate</strong><sup>3</sup>.",
       "Aquel 2011 dejó instalada una severa crisis deportiva y mediática: a la decepcionante eliminación prematura del seleccionado Sub-20 en casa, se sumó el repudio nacional por el inaceptable escándalo de violencia de género en un bar de Bogotá protagonizado por el entonces técnico de mayores, Hernán Darío el 'Bolillo' Gómez, lo que forzó su inmediata salida<sup>1</sup>.",
       "Ante el cráter institucional y mediático, el Presidente Santos asumió personalmente un rol intervencionista inédito. Tras la salida temporal de Gómez, Santos en persona llamó a <strong>Luis Bedoya</strong> presionándolo sobre la necesidad urgente de contratar a un \"técnico de clase mundial\" que uniera al país. Movió fichas del ajedrez político, gestionó aportes empresariales privados e incrementó el presupuesto de ayudas de Coldeportes para garantizar el costoso fichaje institucional del argentino <strong>José Nestór Pékerman</strong><sup>1</sup>.",
-      "La exitosa <strong>Era Pékerman</strong> (dos clasificaciones mundiales tras 16 años de sequía) quedó innegablemente adherida a la imagen de Santos: desde apadrinar pacientemente su llegada, hasta su recordada intervención a puertas cerradas tratando de proteger y retener al seleccionador en su cargo pocos días antes de acabar su gobierno, cuando <strong>Ramón Jesurún</strong> (quien reemplazó a Bedoya en el poder de la Federación tras explotar el FIFA Gate) ya maniobraba fríamente para desvincular al argentino del banquillo nacional por disputas económicas.<sup>2</sup>"
+      "La exitosa <strong>Era Pékerman</strong> (dos clasificaciones mundiales tras 16 años de sequía) quedó innegablemente adherida a la imagen de Santos: desde apadrinar pacientemente su llegada, hasta su recordada intervención a puertas cerradas tratando de proteger y retener al seleccionador en su cargo pocos días antes de acabar su gobierno, cuando <strong>Ramón Jesurún</strong> (quien reemplazó a Bedoya en el poder de la Federación tras explotar el FIFA Gate) ya maniobraba fríamente para desvincular al argentino del banquillo nacional por disputas económicas.<sup>2</sup>",
+      "En paralelo al plano deportivo, durante su gobierno se mantuvo la diplomacia empresarial ligada al entorno del Real Madrid: en el marco del programa de autopistas <strong>4G</strong>, la constructora española <strong>ACS</strong> —presidida por <strong>Florentino Pérez</strong>— obtuvo en 2014 el millonario contrato de la autopista <strong>Conexión Pacífico 1</strong> (Medellín-Bolombolo), consolidando la presencia de capitales españoles en la infraestructura nacional<sup>5,6</sup>."
     ],
     editorialGallery: [
       {
@@ -1230,9 +1248,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
         credit: "Cuba Debate"
       },
       {
-        url: "https://www.eje21.com.co/site/wp-content/uploads/2018/05/Santos-condecora-a-Pekerman.jpg",
-        caption: "La Selección Colombiana de Fútbol, con el ‘Profe’ José Pekerman a la cabeza, llegó este jueves a la Casa de Nariño para recibir el Tricolor Nacional de manos del Presidente Santos, antes de viajar al Mundial de Rusia 2018.",
-        credit: "Eje 21"
+        url: "/galeria/pekerman-colombia.jpg",
+        caption: "José Néstor Pékerman al frente de la Selección Colombia rumbo a Rusia 2018.",
+        caption_en: "José Néstor Pékerman leading the Colombia National Team ahead of Russia 2018.",
+        credit: "Wikimedia Commons"
       }
     ],
     sources: [
@@ -1251,6 +1270,14 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Mundial Sub-20 2011 Colombia (Wikipedia)",
         url: "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-20_de_2011"
+      },
+      {
+        label: "Los negocios de Florentino Pérez en Colombia (Semana)",
+        url: "https://www.semana.com/los-negocios-de-florentino-perez-en-colombia/403396-3/"
+      },
+      {
+        label: "Los millonarios contratos en Colombia de Florentino Pérez (Las2orillas)",
+        url: "https://www.las2orillas.co/los-millonarios-contratos-colombia-emperador-llamado-florentino-perez/"
       }
     ],
     name_en: "Juan Manuel Santos",
@@ -1260,7 +1287,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "The initial picture of his relationship with top executives occurred in July <strong>2011</strong>. With Santos in the presidency, Colombia hosted the <strong>U-20 Youth World Cup</strong><sup>4</sup>. Postcards from that year show Santos inaugurating the tournament on the pitch of <strong>El Campín</strong>, smiling alongside the untouchable <strong>Sepp Blatter</strong> and the Federation's president <strong>Luis Bedoya</strong>; years later, both of their heads would roll internationally as confessed masterminds of the global scandal known as <strong>FIFA Gate</strong><sup>3</sup>.",
       "That year 2011 left a severe sporting and media crisis installed: besides the disappointing early, home-soil elimination of the U-20 squad, there was massive national repudiation over an unacceptable gender violence scandal in a Bogota bar perpetrated by the senior team's then-manager, Hernan Dario 'Bolillo' Gomez, forcing his immediate resignation.<sup>1</sup>",
       "Facing an institutional crater, President Santos personally assumed an unprecedented interventionist role. Following Gomez's temporary exit, Santos himself called <strong>Luis Bedoya</strong> pressuring him about the urgent need to hire a \"world-class coach\" who would unite the country. He moved political chess pieces, arranged private corporate contributions, and increased Coldeportes' aid budget to guarantee the expensive institutional signing of the Argentine <strong>José Nestor Pékerman</strong>.<sup>1</sup>",
-      "The successful <strong>Pékerman Era</strong> (two World Cup qualifications after a 16-year drought) remained undeniably glued to Santos's image: from patiently sponsoring his arrival to his widely-remembered closed-door intervention trying to protect and retain the manager in his post just days before leaving office, exactly when <strong>Ramon Jesurun</strong> (who took power at the Federation after Bedoya fell to FIFA Gate) was already coldly maneuvering to sever ties with the Argentine over financial disputes.<sup>2</sup>"
+      "The successful <strong>Pékerman Era</strong> (two World Cup qualifications after a 16-year drought) remained undeniably glued to Santos's image: from patiently sponsoring his arrival to his widely-remembered closed-door intervention trying to protect and retain the manager in his post just days before leaving office, exactly when <strong>Ramon Jesurun</strong> (who took power at the Federation after Bedoya fell to FIFA Gate) was already coldly maneuvering to sever ties with the Argentine over financial disputes.<sup>2</sup>",
+      "Alongside the sporting front, corporate diplomacy tied to Real Madrid's leadership continued during his term: under the <strong>4G highways</strong> program, Spanish construction giant <strong>ACS</strong>—chaired by <strong>Florentino Pérez</strong>—secured in 2014 the multimillion-euro contract for the <strong>Conexión Pacífico 1</strong> highway (Medellín–Bolombolo), cementing Spanish capital's presence in national infrastructure.<sup>5,6</sup>"
     ]
   },
   {
@@ -1276,8 +1304,8 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       "Para algunos críticos que asocian el peso de ser estadista con mayor sobriedad y menos espectáculos vacíos, esta peculiar obsesión (sumado a su impopular gestión durante el estallido social de 2021) le hizo rivalizar el título nada honroso del mandato menos hábil con antecesores centenarios como Marroquín.",
       "Bajo su mandato estalló un escandaloso tsunami a nivel dirigencial sin precedentes. Por primera vez desde su fundación, la <strong>Federación Colombiana de Fútbol</strong> bajo el mando de <strong>Ramón Jesurún</strong> enfrentó durísimas investigaciones y millonarias multas impuestas por la <strong>Superintendencia de Industria y Comercio (SIC)</strong> tras destaparse el escandaloso desvío y reventa pirata de boletería para los partidos de local en las eliminatorias del Mundial Rusia 2018<sup>1,2</sup>.",
       "Durante la pandemia, la crisis escaló porque el recién creado <strong>Ministerio del Deporte</strong> bajo el mando de Ernesto Lucena, amenazó con solicitar la cabeza del cuestionado Ramón Jesurún para destrabar los roces inter-institucionales y permitir el retorno de la liga<sup>3</sup>.",
-      "Sin embargo, la historia pareció dar un giro de 180 grados. Poco antes de entregar el poder en agosto de 2022, el gobierno de Duque recibió por todo lo alto a <strong>Gianni Infantino</strong>, el nuevo presidente de la FIFA, solidificando así sus relaciones diplomáticas al más alto nivel e invistiendo al dirigente local Jesurún de mayor intocabilidad (debido a su alianza burocrática internacional en Suiza)<sup>1</sup>.",
-      "Simultáneamente a la foto y la visita protocolar cerrando su período, investigaciones formales desde dependencias del Ejecutivo, como aquella iniciada por el <strong>Ministerio del Trabajo</strong> indagando a la FCF por la negativa de las directivas a sentarse y reconocer los derechos laborales de la agremiación de jugadores locales (<strong>Acolfutpro</strong>), entraron repentinamente en el congelador. Hoy por hoy, Duque posa relajado ostentando un cargo y un generoso sueldo desde Suiza como miembro de la junta directiva de la prestigiosa <strong>Fundación FIFA</strong>.<sup>5</sup>"
+      "Sin embargo, la historia pareció dar un giro de 180 grados. En julio de 2022, poco antes de entregar el poder, el gobierno de Duque recibió y condecoró con la Orden de Boyacá a <strong>Gianni Infantino</strong>, presidente de la FIFA, solidificando la relación diplomática al más alto nivel en un entorno donde también había tenido peso la jurista colombiana <strong>María Claudia Rojas</strong> en la Cámara de Investigación del Comité de Ética de la FIFA<sup>6,7</sup>.",
+      "Simultáneamente a esa cercanía institucional, investigaciones formales desde dependencias del Ejecutivo —como las indagaciones en la <strong>SIC</strong> sobre presuntos vetos y la Liga Femenina, y el proceso en el <strong>Ministerio del Trabajo</strong> por la negativa de las directivas a reconocer los derechos laborales de la agremiación de jugadores (<strong>Acolfutpro</strong>)— quedaron estancadas o archivadas al cierre de su mandato. Tras dejar la presidencia, Duque se vinculó a la junta directiva de la <strong>Fundación FIFA</strong><sup>5,6</sup>."
     ],
     editorialGallery: [
       {
@@ -1310,17 +1338,25 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Ministerio del Trabajo reversa decisión del Gobierno Duque y ordena diálogo entre Dimayor, FCF y Acolfutpro",
         url: "https://www.infobae.com/america/colombia/2022/10/31/ministerio-del-trabajo-reversa-decision-del-gobierno-duque-y-ordena-dialogo-entre-dimayor-fcf-y-acolfutpro/"
+      },
+      {
+        label: "Presidente de Colombia condecora a Gianni Infantino (FIFA)",
+        url: "https://inside.fifa.com/es/organisation/president/news/presidente-colombia-condecora-gianni-infantino-por-servicios-al-pais"
+      },
+      {
+        label: "FIFA ratificó a María Claudia Rojas en el Comité de Ética (El Colombiano)",
+        url: "https://www.elcolombiano.com/deportes/futbol/fifa-ratifico-a-maria-claudia-rojas-como-presidente-de-comite-de-etica-XA6507176"
       }
     ],
     name_en: "Ivan Duque",
     shortDescription_en: "Crisis management, Infantino, and an institutional pause.",
     paragraphs_en: [
-      "The public staging of President <strong>Ivan Duque</strong> frequently relied on an unprecedented and repetitive use of keepie-uppies ('cabecitas'). He seemed to possess a media obsession with demonstrating his football skills with a ball in any official setting; whether welcoming the league champion, inaugurating a rural school, or standing at a corporate FIFA event with Real Madrid.",
+      "The public staging of President <strong>Ivan Duque</strong> frequently relied on an unprecedented and repetitive use of keepie-uppies ('cabecitas'). He seemed to possess a media obsession with demonstrating his football skills with a ball in any official setting; whether welcoming the league champion, inaugurating a rural school, or standing at a corporate FIFA event with Real Madrid.<sup>1</sup>",
       "To certain critics who equate the gravitas of a statesman with more sobriety and fewer empty spectacles, this peculiar obsession (combined with his highly unpopular management during the massive 2021 social unrest) made him vie for the unhonorable title of least capable mandate alongside centennial predecessors like Marroquin.",
-      "Under his administration, a scandalous and unprecedented executive-level tsunami erupted. For the first time since its foundation, the <strong>Colombian Football Federation</strong> under the leadership of <strong>Ramon Jesurun</strong> confronted severe investigations and millionaire fines imposed by the <strong>Superintendency of Industry and Commerce (SIC)</strong> after the scandalous diversion and ticket-scalping ring regarding local qualifying matches for the 2018 Russia World Cup was uncovered.<sup>3</sup>",
-      "During the pandemic lockdowns, the crisis escalated because the newly created <strong>Ministry of Sports</strong> under Ernesto Lucena threatened to demand the resignation of the embattled Ramon Jesurun to resolve inter-institutional friction and allow the return of the football league.",
-      "However, the story seemed to take a sharp 180-degree turn. Shortly before handing over power in August 2022, Duque's government rolled out the red carpet to receive <strong>Gianni Infantino</strong>, the new president of FIFA, thus solidifying top-level diplomatic relations and investing the local executive Jesurun with a greater aura of untouchability (due to his international bureaucratic alliance in Switzerland).",
-      "Simultaneously to the group photo and protocol visit marking the end of his term, formal investigations originating from Executive departments—such as the one initiated by the <strong>Ministry of Labor</strong> scrutinizing the FCF over the executives' refusal to sit down and recognize the labor rights of the local players' union (<strong>Acolfutpro</strong>)—suddenly went into the freezer. Today, Duque poses relaxed, flaunting an office and a generous salary from Switzerland as a member of the board of directors of the prestigious <strong>FIFA Foundation</strong>.<sup>5</sup>"
+      "Under his administration, a scandalous and unprecedented executive-level tsunami erupted. For the first time since its foundation, the <strong>Colombian Football Federation</strong> under the leadership of <strong>Ramon Jesurun</strong> confronted severe investigations and millionaire fines imposed by the <strong>Superintendency of Industry and Commerce (SIC)</strong> after the scandalous diversion and ticket-scalping ring regarding local qualifying matches for the 2018 Russia World Cup was uncovered.<sup>1,2</sup>",
+      "During the pandemic lockdowns, the crisis escalated because the newly created <strong>Ministry of Sports</strong> under Ernesto Lucena threatened to demand the resignation of the embattled Ramon Jesurun to resolve inter-institutional friction and allow the return of the football league.<sup>3</sup>",
+      "However, the story seemed to take a sharp 180-degree turn. In July 2022, shortly before leaving office, Duque's government welcomed and decorated FIFA President <strong>Gianni Infantino</strong> with the Order of Boyacá, solidifying top-level diplomatic ties in an environment where Colombian jurist <strong>María Claudia Rojas</strong> had also held a prominent role as head of FIFA's Ethics Committee Investigation Chamber.<sup>6,7</sup>",
+      "Simultaneously with this institutional closeness, formal Executive investigations—such as the <strong>SIC</strong> inquiries into alleged player vetoes and the Women's League, and the <strong>Ministry of Labor</strong> proceeding over the executives' refusal to recognize the labor rights of the players' union (<strong>Acolfutpro</strong>)—stalled or were shelved at the end of his term. After leaving the presidency, Duque joined the board of directors of the <strong>FIFA Foundation</strong>.<sup>5,6</sup>"
     ]
   },
   {
@@ -1333,7 +1369,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     image: "/presidentes/Gustavo_Petro.jpg",
     paragraphs: [
       "<strong>Gustavo Petro</strong> asumió la presidencia en <strong>2022</strong> como el primer mandatario de izquierda en la historia reciente de Colombia. Su llegada al poder modificó la relación entre el Ejecutivo y la cúpula directiva del fútbol profesional: la Casa de Nariño pasó de ser una aliada de la dirigencia a adoptar una postura de supervisión institucional más activa<sup>1,2</sup>.",
-      "Esta tensión se manifestó en episodios concretos. En <strong>2023</strong>, el Ministerio del Deporte, bajo la dirección de <strong>Astrid Rodríguez</strong>, impulsó una reforma al sistema de inspección y vigilancia de los clubes profesionales, generando resistencia en la Dimayor.<sup>3</sup> El presidente ha señalado públicamente la necesidad de democratizar la propiedad de los clubes y garantizar los derechos laborales de los jugadores, temas largamente postergados en el debate institucional del fútbol colombiano.",
+      "Esta tensión se manifestó en episodios concretos. En <strong>2023</strong>, el Ministerio del Deporte, bajo la dirección de <strong>Astrid Rodríguez</strong>, impulsó una reforma al sistema de inspección y vigilancia de los clubes profesionales, generando resistencia en la Dimayor<sup>3</sup>. El presidente ha señalado públicamente la necesidad de democratizar la propiedad de los clubes y garantizar los derechos laborales de los jugadores, mientras los estadios de fútbol —especialmente el Metropolitano de Barranquilla durante partidos de la Selección Colombia— se convirtieron en escenario de polarización política con cánticos masivos de <em>«Fuera Petro»</em><sup>7</sup>.",
       "El ciclo de Petro coincidió también con un momento de visibilidad internacional para el <strong>fútbol femenino colombiano</strong>. La <strong>Selección Colombia Femenina</strong> llegó a la final de la <strong>Copa América Femenina 2022</strong> (subcampeona ante Brasil)<sup>5</sup> y en <strong>2023</strong> alcanzó los cuartos de final del <strong>Mundial Femenino Australia-Nueva Zelanda</strong>, donde cayó ante Inglaterra, eventual campeón del torneo.<sup>4,6</sup> La actuación consolidó a Colombia como una de las potencias emergentes del fútbol mundial femenino y elevó el perfil público del deporte practicado por mujeres, evidenciando la brecha entre el éxito deportivo de las jugadoras y la gestión administrativa de la Federación.",
       "En perspectiva histórica, la relación entre el gobierno Petro y la dirigencia del fútbol representa un contraste con los ciclos anteriores descritos en esta línea de tiempo: ni la cooptación del narcofútbol de los 80 y 90, ni la diplomacia empresarial de la era Uribe-Santos, sino un modelo de supervisión estatal que busca mayor regulación sobre una industria deportiva tradicionalmente autorregulada."
     ],
@@ -1361,6 +1397,10 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
       {
         label: "Colombia femenino, potencia emergente (Semana)",
         url: "https://www.semana.com/deportes/articulo/colombia-femenina-una-potencia-emergente-en-el-futbol-mundial/202339/"
+      },
+      {
+        label: "Cánticos de 'Fuera Petro' en el estadio Metropolitano (El País)",
+        url: "https://www.elpais.com.co/colombia/clamor-en-el-estadio-metropolitano-de-barranquilla-fuera-petro-fuera-petro-1634.html"
       }
     ],
     editorialImage: [{
@@ -1371,23 +1411,23 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     }],
     editorialGallery: [
       {
-        url: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Colombia_women%27s_national_football_team_-_Copa_Am%C3%A9rica_2022.jpg",
-        caption: "La Selección Colombia Femenina durante la Copa América 2022, clasificatoria al Mundial 2023.",
+        url: "/galeria/seleccion-femenina-colombia-1.jpg",
+        caption: "La Selección Colombia Femenina en competencia internacional.",
         credit: "Wikimedia Commons",
-        caption_en: "Colombia Women's National Team during the 2022 Copa America, qualifying for the 2023 World Cup."
+        caption_en: "Colombia Women's National Team in international competition."
       },
       {
-        url: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Selecci%C3%B3n_femenina_de_f%C3%BAtbol_de_Colombia_en_2023.jpg",
-        caption: "Selección Colombia Femenina en el Mundial 2023.",
+        url: "/galeria/linda-caicedo-colombia.jpg",
+        caption: "Linda Caicedo con la Selección Colombia Femenina.",
         credit: "Wikimedia Commons",
-        caption_en: "Colombia Women's National Team at the 2023 World Cup."
+        caption_en: "Linda Caicedo with the Colombia Women's National Team."
       }
     ],
     name_en: "Gustavo Petro",
     shortDescription_en: "Tension with private football leadership and the rise of women's football.",
     paragraphs_en: [
       "<strong>Gustavo Petro</strong> assumed the presidency in <strong>2022</strong> as the first left-of-center leader in Colombia's recent history. His arrival changed the relationship between the Executive and the leadership of professional football: the Casa de Nariño shifted from being an ally of the football establishment to adopting a more active institutional oversight stance.<sup>1,2</sup>",
-      "This tension manifested in concrete episodes. In <strong>2023</strong>, the Ministry of Sports pushed for reforms to the inspection and oversight system for professional clubs, generating resistance from Dimayor.<sup>3</sup> The president has publicly called for democratizing club ownership and guaranteeing players' labor rights, issues long postponed in Colombian football's institutional debate.",
+      "This tension manifested in concrete episodes. In <strong>2023</strong>, the Ministry of Sports, led by <strong>Astrid Rodríguez</strong>, pushed for reforms to the inspection and oversight system for professional clubs, generating resistance from Dimayor.<sup>3</sup> The president has publicly called for democratizing club ownership and guaranteeing players' labor rights, while football stadiums—especially the Metropolitano in Barranquilla during Colombia National Team matches—became arenas of political polarization with widespread chants of <em>\"Fuera Petro\"</em>.<sup>7</sup>",
       "Petro's term also coincided with a moment of international visibility for <strong>Colombian women's football</strong>. The <strong>Colombian Women's National Team</strong> reached the final of the <strong>2022 Copa America Femenina</strong> (runner-up to Brazil)<sup>5</sup> and in <strong>2023</strong> advanced to the quarterfinals of the <strong>Women's World Cup in Australia-New Zealand</strong>, where it fell to eventual champion England.<sup>4,6</sup> This performance consolidated Colombia as an emerging power in global women's football and raised the public profile of women's sports, highlighting the gap between the players' sporting success and the Federation's administrative management.",
       "In historical perspective, the relationship between the Petro government and football leadership represents a contrast with the previous cycles described in this timeline: neither the co-optation of 1980s and 1990s narco-football, nor the corporate diplomacy of the Uribe-Santos era, but a state oversight model seeking greater regulation of a traditionally self-regulated sports industry."
     ]
